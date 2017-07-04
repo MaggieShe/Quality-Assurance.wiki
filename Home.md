@@ -3,3 +3,6 @@ http://insights.thoughtworkers.org/agile-testing-misunderstanding/
 
 Agile Test Strategy Example Template 
 http://www.testingexcellence.com/agile-test-strategy-example-template/
+
+
+
