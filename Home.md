@@ -56,6 +56,11 @@ For Example a typical smoke test would be - Verify that the application launches
 https://www.guru99.com/smoke-sanity-testing.html
 
 ## Regression Testing
+Regression testing is defined as a type of software testing to confirm that a recent program or code change has not adversely affected existing features.
+
+Regression testing is nothing but full or partial selection of already executed test cases which are re-executed to ensure existing functionalities work fine.
+
+This testing is done to make sure that new code changes should not have side effects on the existing functionalities. It ensures that old code still works once the new code changes are done. 
 https://www.guru99.com/regression-testing.html
 
 ## Non-functional Testing
