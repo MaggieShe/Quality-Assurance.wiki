@@ -5,6 +5,15 @@ http://insights.thoughtworkers.org/agile-testing-misunderstanding/
 http://www.testingexcellence.com/agile-test-strategy-example-template/
 
 ## Integration Testing
+
+In Integration Testing, individual software modules are integrated logically and tested as a group.
+
+A typical software project consists of multiple software modules, coded by different programmers.
+
+ Integration testing focuses on checking data communication amongst these modules.
+
+Hence it is also termed as 'I & T' (Integration and Testing), 'String Testing' and sometimes 'Thread Testing'.
+
 https://www.guru99.com/integration-testing.html
 
 ## System Testing
