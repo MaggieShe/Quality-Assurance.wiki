@@ -1,8 +1,34 @@
-敏捷软件测试常见的七个误区 
+## 敏捷软件测试常见的七个误区 
 http://insights.thoughtworkers.org/agile-testing-misunderstanding/
 
-Agile Test Strategy Example Template 
+## Agile Test Strategy Example Template 
 http://www.testingexcellence.com/agile-test-strategy-example-template/
 
+## Integration Testing
+https://www.guru99.com/integration-testing.html
 
+## System Testing
+https://www.guru99.com/system-testing.html
 
+## Smoke Testing
+Smoke Testing is a kind of Software Testing performed after software build to ascertain that the critical functionalities of the program is working fine. It is executed "before" any detailed functional or regression tests are executed on the software build. The purpose is to reject a badly broken application, so that the QA team does not waste time installing and testing the software application.
+
+In Smoke Testing, the test cases chosen cover the most important functionality or component of the system. The objective is not to perform exhaustive testing, but to verify that the critical functionalities of the system is working fine.
+For Example a typical smoke test would be - Verify that the application launches successfully, Check that the GUI is responsive ... etc.
+https://www.guru99.com/smoke-sanity-testing.html
+
+## Regression Testing
+https://www.guru99.com/regression-testing.html
+
+## Non-functional Testing
+https://www.guru99.com/non-functional-testing.html
+
+## Test Scenario
+A Test Scenario is any functionality that can be tested. It is also called Test Condition or Test Possibility. As a tester, you may put yourself in the end user’s shoes and figure out the real-world scenarios and use cases of the Application Under Test.
+
+Scenario Testing is a variant of Software Testing where Scenarios are Used for Testing. Scenarios help in an Easier Way of Testing of the more complicated Systems
+
+https://www.guru99.com/test-scenario.html
+
+## Test Case
+https://www.guru99.com/test-case.html
