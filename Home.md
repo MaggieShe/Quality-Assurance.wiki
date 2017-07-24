@@ -17,6 +17,18 @@ Hence it is also termed as 'I & T' (Integration and Testing), 'String Testing' a
 https://www.guru99.com/integration-testing.html
 
 ## System Testing
+System testing is the testing of a complete and fully integrated software product.
+
+Usually software is only one element of a larger computer based system. Ultimately, software is interfaced with other software/hardware systems.
+
+System testing is actually a series of different tests whose sole purpose is to exercise the full computer based system. 
+
+Two Category of Software Testing
+
+Black Box Testing
+White Box Testing
+System test falls under the black box testing category of software testing.
+White box testing is the testing of the internal workings or code of a software application. In contrast, black box or system testing is the opposite. System test involves the external workings of the software from the user's perspective.
 https://www.guru99.com/system-testing.html
 
 ## Smoke Testing
