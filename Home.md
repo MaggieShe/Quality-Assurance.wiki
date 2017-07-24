@@ -64,6 +64,9 @@ This testing is done to make sure that new code changes should not have side eff
 https://www.guru99.com/regression-testing.html
 
 ## Non-functional Testing
+
+Like functional testing, there are non-functional requirements like performance, usability, load factor that are also important.
+
 https://www.guru99.com/non-functional-testing.html
 
 ## Test Scenario
